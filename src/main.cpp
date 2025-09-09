@@ -19,7 +19,7 @@
 
 using pros::delay;
 
-
+//checklist 1. ask about how to tune pid 2. ask how to set up odom 3. ask what gain scheduler is 
 void printToLine(bool isLeft, int lineNumber, const std::string& text) {
     // Set text color to white
     pros::screen::set_pen(0xFFFFFF); // White text
@@ -88,15 +88,15 @@ void checkSDCard() {
 // controller
 pros::Controller controller(pros::E_CONTROLLER_MASTER);
 
-
+//add mew drive motors here
 // motor groups
-pros::MotorGroup leftMotors({-11, 12, -14}, pros::MotorGearset::blue); // left motor group - ports 3 (reversed), 4, 5 (reversed)
-pros::MotorGroup rightMotors({19, -18, 20}, pros::MotorGearset::blue); // right motor group - ports 6, 7, 9 (reversed)
+pros::MotorGroup leftMotors({0, 0, 0}, pros::MotorGearset::blue); // left motor group - ports 3 (reversed), 4, 5 (reversed)
+pros::MotorGroup rightMotors(0, 0, 0}, pros::MotorGearset::blue); // right motor group - ports 6, 7, 9 (reversed)
 
 // Inertial Sensor on port 10
 pros::Imu imu(16);
 
-
+//ask how to make odom wheels
 // tracking wheels
 // horizontal tracking wheel encoder. Rotation sensor, port 20, not reversed
 
